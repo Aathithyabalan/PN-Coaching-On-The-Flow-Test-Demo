@@ -2,8 +2,8 @@
 const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const STEPS=[['Start',''],
 ['Website: package card','This is your website. Find the On the Go Tests card and press Buy Now, or press its name to see details.'],
-['Package page','Choose the full package or one small folder. The price at the top changes. Then press Buy Now.'],
-['Checkout and payment','Try the code NEW10. Tick the box and press Complete Payment. No real money is taken.'],
+['Package page','Tick the full package, or as many folders as you want. The total changes. Then press Buy Now.'],
+['Checkout and payment','Try the code NEW10. Tick the box and press Complete Payment. It counts as paid at once. No real money is taken.'],
 ['My packages (main list)','The list of all packages the student has. Try each student type above. Press Open to go inside a package.'],
 ['Inside a package','Open the folders. See open, free, locked, live and not-yet-open tests, notes and videos.'],
 ['Syllabus','Press a topic to mark it revised. Press again for "Revise again".'],
